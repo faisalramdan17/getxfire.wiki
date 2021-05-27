@@ -1,0 +1,7 @@
+- Go to `Cloud Firestore` menu.
+- Click `Create Database`.
+- Choose `Start in production mode`.
+- Click `Next`.
+- Choose nearest `Cloud Firestore location`.
+  - To know the right location, click `Learn more`.
+- Click `Enable`.
