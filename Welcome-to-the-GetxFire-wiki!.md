@@ -1,4 +1,3 @@
-# Welcome to the getxfire wiki!
 
 [![pub package](https://img.shields.io/pub/v/getxfire?color=blue&label=getxfire&logo=getxfire&logoColor=blue)](https://pub.dev/packages/getxfire)
 [![likes](https://badges.bar/getxfire/likes)](https://pub.dev/packages/getxfire/score)
