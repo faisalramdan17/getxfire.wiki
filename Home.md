@@ -4,7 +4,6 @@
 [![likes](https://badges.bar/getxfire/likes)](https://pub.dev/packages/getxfire/score)
 ![building](https://github.com/jonataslaw/get/workflows/build/badge.svg)
 [![Telegram](https://img.shields.io/badge/chat-on%20Telegram-blue.svg)](https://t.me/faisalramdan17)
-<a href="https://www.buymeacoffee.com/faisalramdan17" target="_blank"><img src="https://i.imgur.com/aV6DDA7.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important; box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" > </a>
 
 A Flutter Package that implemented firebase services with getx package example.
 
@@ -18,6 +17,21 @@ It's free, open source, complete, rapid development package for creating Social 
 - Real time.\
   We design it to be real time when it is applied to your app. All the events like post and comment creation, voting(like, dislike), deletion would appears on all the user's phone immediately after the event.
 
+Thanks so much for [sonub.com Publisher](https://pub.dev/publishers/sonub.com/packages)!
+
+**Note:**
+We've been inspired by your package ([fireflutter package](https://pub.dev/packages/fireflutter)).
+
+# Help Maintenance
+
+I've been maintaining quite many repos these days and burning out slowly. If you could help me cheer up, buying me a cup of coffee will make my life really happy and get much energy out of it.
+
+<p><br/>
+    <a title="Buy me a coffee" href="https://www.buymeacoffee.com/faisalramdan17" target="_blank">
+        <img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=faisalramdan17&button_colour=FF5F5F&font_colour=ffffff&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00">
+    </a>
+</p> 
+<br/>
 
 # Features
 
@@ -81,6 +95,12 @@ It's free, open source, complete, rapid development package for creating Social 
 
   - Tight Firestore security rules are applied.
 
+- Admin Site
+
+  - There is no doubt that most apps need admin feature(or site) that works outside of the app. And that should be a desktop version of website since there are much contents to view.
+  - Unfortunately, Flutter web is not ready for production, so we have chosen `Vuejs` to build admin site to manage users, posts, photos and other resources in Fireflutter proejct.
+  - This README.md does not include much information about Admin site. Please visit github repository: [https://github.com/faisalramdan17/getxfire/tree/main/admin-vuejs](https://github.com/faisalramdan17/getxfire/tree/main/admin-vuejs) to know more about it.
+
 
 - Fully Customizable
   - GetxFire package does not involve in any of part application's login or UI. It is completely separated from the app. Thus, it's highly customizable.
@@ -88,6 +108,8 @@ It's free, open source, complete, rapid development package for creating Social 
 # References
 
 - [GetxFire Package](https://github.com/faisalramdan17/getxfire) - This Package.
+- [GetxFire Firebase Project](https://github.com/faisalramdan17/getxfire/tree/main/firebase) - Admin Site with Vuejs.
+- [GetxFire Admin Panel Vuejs](https://github.com/faisalramdan17/getxfire/tree/main/admin-vuejs) - Firebase project for Firestore security rules.
 - [GetxFire Sample App](https://github.com/faisalramdan17/getxfire/tree/main/example) - Example Flutter App.
 - [GetxFire Documentation](https://github.com/faisalramdan17/getxfire/wiki) - Wiki Documentation.
 
@@ -145,3 +167,14 @@ GetX has 3 basic principles. This means that these are the priority for all reso
 GetX is not bloated. It has a multitude of features that allow you to start programming without worrying about anything, but each of these features are in separate containers and are only started after use. If you only use State Management, only State Management will be compiled. If you only use routes, nothing from the state management will be compiled.
 
 GetX has a huge ecosystem, a large community, a large number of collaborators, and will be maintained as long as the Flutter exists. GetX too is capable of running with the same code on Android, iOS, Web, Mac, Linux, Windows, and on your server.
+
+# Social Media
+- <a href="https://www.buymeacoffee.com/faisalramdan17" target="_blank"><img src="https://i.imgur.com/aV6DDA7.png" alt="Buy Me A Coffee" style="height: 100px !important;width: 274px !important; box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" > </a>
+- Buy Me a Coffee : https://www.buymeacoffee.com/faisalramdan17
+- Contact us on Telegram : https://t.me/faisalramdan17
+- Website: https://codingyourlife.id
+- GitHub: https://github.com/faisalramdan17
+- Facebook : https://www.facebook.com/codingyourlife.id
+- Instagram: https://instagram.com/faisalramdan17 & https://instagram.com/codingyourlife.id
+- LinkedIn: https://www.linkedin.com/in/faisalramdan17
+
