@@ -17,10 +17,7 @@ It's free, open source, complete, rapid development package for creating Social 
 - Real time.\
   We design it to be real time when it is applied to your app. All the events like post and comment creation, voting(like, dislike), deletion would appears on all the user's phone immediately after the event.
 
-Thanks so much for [sonub.com Publisher](https://pub.dev/publishers/sonub.com/packages)!
 
-**Note:**
-We've been inspired by your package ([fireflutter package](https://pub.dev/packages/fireflutter)).
 
 # Help Maintenance
 
