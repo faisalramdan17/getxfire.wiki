@@ -242,7 +242,7 @@ await GetxFire.signInWithEmailAndPassword(
   onError: (code, message) {},
 );
 ```
-#### Login With Google
+#### Login With Google (Google Sign-in)
 ```
 await GetxFire.signInWithGoogle(
   onSuccess: (userCredential) {
