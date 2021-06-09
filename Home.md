@@ -291,13 +291,13 @@ GetxFire.userStateChanges(setState);
 <!-- - [GetxFire Firebase Project](https://github.com/faisalramdan17/getxfire/tree/main/firebase) - Admin Site with Vuejs. -->
 <!-- - [GetxFire Admin Panel Vuejs](https://github.com/faisalramdan17/getxfire/tree/main/admin-vuejs) - Firebase project for Firestore security rules. -->
 
-## Packages Dependencies
+# Packages Dependencies
 These are the available Packages Dependencies in this repository.
 
 | Plugin | Pub | Points | Popularity | Likes |
 |--------|-----|--------|------------|-------|
-| [android_alarm_manager](./packages/android_alarm_manager/) | [![pub package](https://img.shields.io/pub/v/android_alarm_manager.svg)](https://pub.dev/packages/android_alarm_manager) | [![pub points](https://badges.bar/android_alarm_manager/pub%20points)](https://pub.dev/packages/android_alarm_manager/score) |  [![popularity](https://badges.bar/android_alarm_manager/popularity)](https://pub.dev/packages/android_alarm_manager/score) | [![likes](https://badges.bar/android_alarm_manager/likes)](https://pub.dev/packages/android_alarm_manager/score) |
-| [android_intent](./packages/android_intent/) | [![pub package](https://img.shields.io/pub/v/android_intent.svg)](https://pub.dev/packages/android_intent) | [![pub points](https://badges.bar/android_intent/pub%20points)](https://pub.dev/packages/android_intent/score) | [![popularity](https://badges.bar/android_intent/popularity)](https://pub.dev/packages/android_intent/score) | [![likes](https://badges.bar/android_intent/likes)](https://pub.dev/packages/android_intent/score) |
+| [firebase_core](./packages/firebase_core/) | [![pub package](https://img.shields.io/pub/v/firebase_core.svg)](https://pub.dev/packages/firebase_core) | [![pub points](https://badges.bar/firebase_core/pub%20points)](https://pub.dev/packages/firebase_core/score) |  [![popularity](https://badges.bar/firebase_core/popularity)](https://pub.dev/packages/firebase_core/score) | [![likes](https://badges.bar/firebase_core/likes)](https://pub.dev/packages/firebase_core/score) |
+| [firebase_auth](./packages/firebase_auth/) | [![pub package](https://img.shields.io/pub/v/firebase_auth.svg)](https://pub.dev/packages/firebase_auth) | [![pub points](https://badges.bar/firebase_auth/pub%20points)](https://pub.dev/packages/firebase_auth/score) | [![popularity](https://badges.bar/firebase_auth/popularity)](https://pub.dev/packages/firebase_auth/score) | [![likes](https://badges.bar/firebase_auth/likes)](https://pub.dev/packages/firebase_auth/score) |
 
 
 
