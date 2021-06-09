@@ -296,8 +296,8 @@ These are the available Packages Dependencies in this repository.
 
 | Plugin | Pub | Points | Popularity | Likes |
 |--------|-----|--------|------------|-------|
-| [firebase_core](./packages/firebase_core/) | [![pub package](https://img.shields.io/pub/v/firebase_core.svg)](https://pub.dev/packages/firebase_core) | [![pub points](https://badges.bar/firebase_core/pub%20points)](https://pub.dev/packages/firebase_core/score) |  [![popularity](https://badges.bar/firebase_core/popularity)](https://pub.dev/packages/firebase_core/popularity) | [![likes](https://badges.bar/firebase_core/likes)](https://pub.dev/packages/firebase_core/likes) |
-| [firebase_auth](./packages/firebase_auth/) | [![pub package](https://img.shields.io/pub/v/firebase_auth.svg)](https://pub.dev/packages/firebase_auth) | [![pub points](https://badges.bar/firebase_auth/pub%20points)](https://pub.dev/packages/firebase_auth/score) | [![popularity](https://badges.bar/firebase_auth/popularity)](https://pub.dev/packages/firebase_auth/popularity) | [![likes](https://badges.bar/firebase_auth/likes)](https://pub.dev/packages/firebase_auth/likes) |
+| [firebase_core](https://pub.dev/packages/firebase_core/) | [![pub package](https://img.shields.io/pub/v/firebase_core.svg)](https://pub.dev/packages/firebase_core) | [![pub points](https://badges.bar/firebase_core/pub%20points)](https://pub.dev/packages/firebase_core/score) |  [![popularity](https://badges.bar/firebase_core/popularity)](https://pub.dev/packages/firebase_core/popularity) | [![likes](https://badges.bar/firebase_core/likes)](https://pub.dev/packages/firebase_core/likes) |
+| [firebase_auth](https://pub.dev/packages/firebase_auth/) | [![pub package](https://img.shields.io/pub/v/firebase_auth.svg)](https://pub.dev/packages/firebase_auth) | [![pub points](https://badges.bar/firebase_auth/pub%20points)](https://pub.dev/packages/firebase_auth/score) | [![popularity](https://badges.bar/firebase_auth/popularity)](https://pub.dev/packages/firebase_auth/popularity) | [![likes](https://badges.bar/firebase_auth/likes)](https://pub.dev/packages/firebase_auth/likes) |
 
 
 
